@@ -1,0 +1,41 @@
+prolific_id,quantity,quality,age,age_over_35,female,education,educ_ba_plus,treatment
+5ced5d2d5919ea0019fa067d,6,6,32,0,1,High school graduate,0,0
+5f516a44067fba1b4c562a55,9,9,40,1,0,Bachelors,1,0
+628f572a2d1304a34b9e1a37,7,4,77,1,0,Master's,1,0
+6667036263edc8e65aabf5c1,8,8,25,0,1,Bachelors,1,0
+6694251bbfc3e4a246f8125a,6,6,52,1,1,Master's,1,0
+66bf7692afaf8a137dd8d1bd,5,4,26,0,1,Master's,1,0
+66c8953373bd0d7a8b39d0cb,7,6,30,0,1,Bachelors,1,0
+671b46381f32fd13e0bd30ea,5,4,53,1,0,Bachelors,1,0
+672b806aa4163a49a1376226,6,4,38,1,1,Doctorate,1,0
+673c80ea842819b212386b6e,3,2,21,0,0,Bachelors,1,0
+67598608710143c154121b07,4,4,24,0,0,Bachelors,1,0
+67b6bc9cb6305ae9e28dfb2b,6,3,26,0,1,Bachelors,1,0
+67d04d989e47e515059dee2d,9,9,25,0,0,Doctorate,1,0
+67d08d8bfb1d7900834824f7,9,9,28,0,1,Doctorate,1,0
+67d1c2ab7be66a6085721f6c,3,2,23,0,0,Bachelors,1,0
+67d34d55aa336be15bbc95e8,6,5,54,1,1,Doctorate,1,0
+67d41dd9c0c6f36a61383587,8,8,29,0,1,Bachelors,1,0
+67dc2076f3a330eb3c1f6901,9,8,32,0,1,Master's,1,0
+67f65a16d76fa76c28091ede,6,5,51,1,1,Bachelors,1,0
+67fa5352172f04e7892ca563,4,4,23,0,1,Master's,1,0
+5b6d98d55d764f000151a842,10,9,28,0,0,Master's,1,1
+5c3d36edababef0001603f67,8,8,30,0,0,Master's,1,1
+615aff05691d41b8ce734ca0,13,8,29,0,1,Currently in College,0,1
+6480fdb35359bd308df67b77,10,10,22,0,0,Associate's,0,1
+650f65aac58fe4dc08bbe23f,5,4,32,0,0,High school graduate,0,1
+66324d7b75233b6df004695d,7,7,46,1,0,Master's,1,1
+664070b4d08d92e1c904a1e8,7,7,42,1,0,Bachelor's,0,1
+6667036263edc8e65aabf5c1,10,10,25,0,1,Bachelor's,0,1
+667a18b6a5ac2521df738cdf,6,5,41,1,1,Doctorate,1,1
+66c0e527746d984d9bff5f3f,12,12,33,0,0,Bachelor's,0,1
+66cecaedfdf1fe2c010e9a3e,7,7,32,0,1,Currently in College,0,1
+66d9ac340322a22f94824387,6,4,28,0,1,Associate's,0,1
+67210a7818b93a105b733212,3,2,27,0,1,Master's,1,1
+672aa464584c18da49d18cf7,6,4,24,0,1,Bachelor's,0,1
+672b806aa4163a49a1376226,7,6,38,1,1,Doctorate,1,1
+67d00f3c2f4828de9b0ce5e6,8,7,44,1,0,Master's,1,1
+67d1ec1596e005ff60294b23,6,4,21,0,1,Bachelor's,0,1
+67e87343b003b7ad6ceae915,6,2,19,0,0,GED,0,1
+682df9da9ab812c2d866b6ab,6,4,48,1,0,Bachelor's,0,1
+683c08a7ac2b87a694dbbc57,11,11,42,1,1,Doctorate,1,1
